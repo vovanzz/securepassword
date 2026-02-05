@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: secure-password-api
+
+secure-password:
+  argon2:
+    iterations: 2
+    memory-kb: 65536  # 64 MB
+    parallelism: 1
+
+logging:
+  level:
+    dev.vovanzz.password: DEBUG
